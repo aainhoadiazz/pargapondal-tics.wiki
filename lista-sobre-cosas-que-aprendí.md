@@ -1,0 +1,3 @@
+-usar mejor canva para presentaciones
+-sacar capturas en ordenador
+-hacer diferentes cosas con canva
